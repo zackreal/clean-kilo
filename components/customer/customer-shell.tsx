@@ -226,7 +226,7 @@ export function CustomerShell() {
           </p>
           <p className="text-[9px] text-zinc-500 font-medium max-w-xs leading-relaxed">
             &copy; 2026 Hak Cipta Dilindungi. <br/>
-            Dibangun dengan ♥ untuk Proyek UAS CRM.
+            Dibangun dengan ♥ oleh Zavilum.
           </p>
         </div>
       </footer>

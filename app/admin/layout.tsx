@@ -348,8 +348,7 @@ export default function AdminLayout({
               </p>
               <p className="mt-1.5 flex items-center justify-center gap-1 text-[11px] font-medium text-zinc-400 md:mt-0 md:justify-end">
                 Dibangun dengan{" "}
-                <span className="text-xs text-red-500">♥</span> untuk Proyek
-                UAS
+                <span className="text-xs text-red-500">♥</span> oleh Zavilum
               </p>
             </div>
           </footer>
